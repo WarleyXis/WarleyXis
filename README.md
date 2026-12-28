@@ -42,3 +42,8 @@ Hoje meu projeto principal é um agente de IA que roda no próprio computador, c
 **Estudando agora**
 
 <img src="assets/chip-javascript.svg" alt="JavaScript"> <img src="assets/chip-nodejs.svg" alt="Node.js"> <img src="assets/chip-docker.svg" alt="Docker">
+
+<!-- CONTATO: o botão é uma imagem com link para o seu LinkedIn -->
+<h2><img src="assets/titulo-contato.svg" alt="Contato"></h2>
+
+<a href="https://www.linkedin.com/in/warleysantos-dev"><img src="assets/botao-linkedin.svg" alt="Falar comigo no LinkedIn"></a>
