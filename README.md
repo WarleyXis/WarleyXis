@@ -34,18 +34,11 @@ Hoje meu projeto principal é um agente de IA que roda no próprio computador, c
 <!-- TECNOLOGIAS: cada etiqueta é uma imagem da pasta assets -->
 <h2><img src="assets/titulo-tecnologias.svg" alt="Tecnologias"></h2>
 
-**Backend e IA**
+**Uso nos projetos**
 
 <img src="assets/chip-python.svg" alt="Python"> <img src="assets/chip-fastapi.svg" alt="FastAPI"> <img src="assets/chip-sqlite.svg" alt="SQLite"> <img src="assets/chip-sqlalchemy.svg" alt="SQLAlchemy"> <img src="assets/chip-pytest.svg" alt="Pytest"> <img src="assets/chip-playwright.svg" alt="Playwright"> <img src="assets/chip-ollama.svg" alt="Ollama"> <img src="assets/chip-nestjs.svg" alt="NestJS"> <img src="assets/chip-postgresql.svg" alt="PostgreSQL">
+<img src="assets/chip-react.svg" alt="React"> <img src="assets/chip-typescript.svg" alt="TypeScript"> <img src="assets/chip-vite.svg" alt="Vite"> <img src="assets/chip-nextjs.svg" alt="Next.js"> <img src="assets/chip-html.svg" alt="HTML"> <img src="assets/chip-css.svg" alt="CSS"> <img src="assets/chip-git.svg" alt="Git">
 
-**Frontend**
-
-<img src="assets/chip-react.svg" alt="React"> <img src="assets/chip-typescript.svg" alt="TypeScript"> <img src="assets/chip-vite.svg" alt="Vite"> <img src="assets/chip-nextjs.svg" alt="Next.js"> <img src="assets/chip-html.svg" alt="HTML"> <img src="assets/chip-css.svg" alt="CSS">
-
-**Base**
-
-<img src="assets/chip-c.svg" alt="C"> <img src="assets/chip-git.svg" alt="Git">
-
-**Próximos estudos**
+**Estudando agora**
 
 <img src="assets/chip-javascript.svg" alt="JavaScript"> <img src="assets/chip-nodejs.svg" alt="Node.js"> <img src="assets/chip-docker.svg" alt="Docker">
