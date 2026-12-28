@@ -31,10 +31,6 @@ Hoje meu projeto principal é um agente de IA que roda no próprio computador, c
 
 **Loja virtual** é um sistema em desenvolvimento que reúne site de vendas, painel administrativo e vendas presenciais com o mesmo estoque. Usa Next.js, NestJS e PostgreSQL. O código é privado.
 
-<a href="https://github.com/WarleyXis/portfolio-pessoal"><img src="assets/projeto-portfolio.svg" alt="Portfólio pessoal" width="100%"></a>
-
-**[portfolio-pessoal](https://github.com/WarleyXis/portfolio-pessoal)** é a minha página pessoal, feita com HTML e CSS puros. Em construção.
-
 <!-- TECNOLOGIAS: cada etiqueta é uma imagem da pasta assets -->
 <h2><img src="assets/titulo-tecnologias.svg" alt="Tecnologias"></h2>
 
